@@ -39,7 +39,6 @@ const onithi = {
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | **Job Market Intelligence** | Data collection & validation pipeline analyzing Sri Lankan tech job ads | `Python` · `Pandas` · `Jupyter` |
-| **Amorette** | Interactive digital letter-writing web app with custom envelopes, wax seals & shareable links | `React` · `TypeScript` · `Figma` |
 | **ResQ** | Natural disaster alert & emergency response mobile app with community reporting | `Kotlin` · `Jetpack Compose` · `Firebase` · `Flutter` |
 | **Haritha** | Multi-role environmental complaint management system with live map pinning & reporting | `PHP` · `MySQL` · `Leaflet.js` · `OpenStreetMap` |
 | **SmartMove** | Transport management system featuring NoSQL document storage, GridFS & REST APIs | `Spring Boot` · `MongoDB` · `Oracle DB` |
