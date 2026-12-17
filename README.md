@@ -10,15 +10,12 @@
 
 ```js
 const onithi = {
-  role: "Academic Tutor @ NIBM & Software Engineering Student",
-  education: "HDSE @ NIBM (Diploma w/ Distinction, 3.90 GPA)",
   interests: ["Full-Stack Development", "Mobile Engineering", "AI Enthusiast"],
   currently: "learning by building & exploring data pipelines + Docker",
   location: "Galle, Sri Lanka"
 };
 ```
 
-> I enjoy turning ideas into working systems—whether that's a full-stack web app, a mobile disaster-response tool, a data pipeline, or wiring up sensors on a microcontroller.
 
 ### `~/tools`
 
